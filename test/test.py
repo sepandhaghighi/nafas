@@ -509,9 +509,6 @@ False
 >>> config["unit"] = "1"
 >>> validate_config(config)
 False
-
-Duration formatting preserves durations at or above one hour, carries rounded seconds, and keeps zero minutes in average mode.
-
 >>> convert_time(3600)
 '60 minutes, 00 seconds'
 >>> convert_time(3665)
