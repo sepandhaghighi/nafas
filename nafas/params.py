@@ -102,7 +102,7 @@ STANDARD_MENU = {
         18: "Fire",
         19: "Retention",
         20: "Swooning",
-        21: "Bee Breath",
+        21: "Bee",
         22: "Skull Shining Breath",
         23: "Floating Breath"},
     "level": {
@@ -175,11 +175,11 @@ SWOONING_MEDIUM = {"ratio": [5, 10, 7, 0], "unit": 1, "pre": 3, "cycle": 12}
 SWOONING_ADVANCED = {"ratio": [5, 10, 7, 0], "unit": 1, "pre": 3, "cycle": 21}
 
 
-BEE_BREATH_BEGINNER = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 5}
+BEE_BEGINNER = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 5}
 
-BEE_BREATH_MEDIUM = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 10}
+BEE_MEDIUM = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 10}
 
-BEE_BREATH_ADVANCED = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 21}
+BEE_ADVANCED = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 21}
 
 SKULL_SHINING_BEGINNER = {"ratio": [1, 0, 1, 0], "unit": 1, "pre": 3, "cycle": 30}
 
@@ -562,9 +562,9 @@ PROGRAMS = {"Clear Mind": {"Beginner": CLEAR_MIND_BEGINNER,
             "Swooning": {"Beginner": SWOONING_BEGINNER,
                          "Medium": SWOONING_MEDIUM,
                          "Advanced": SWOONING_ADVANCED},
-            "Bee Breath": {"Beginner": BEE_BREATH_BEGINNER,
-                           "Medium": BEE_BREATH_MEDIUM,
-                           "Advanced": BEE_BREATH_ADVANCED},
+            "Bee": {"Beginner": BEE_BEGINNER,
+                           "Medium": BEE_MEDIUM,
+                           "Advanced": BEE_ADVANCED},
             "Skull Shining Breath": {"Beginner": SKULL_SHINING_BEGINNER,
                                      "Medium": SKULL_SHINING_MEDIUM,
                                      "Advanced": SKULL_SHINING_ADVANCED},
