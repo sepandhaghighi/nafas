@@ -6,10 +6,10 @@
 
 # Other Contributors
 ----------
-- [@the8thbit](https://github.com/the8thbit)
 - [@sarahfard](https://github.com/sarahfard) **
 - [@oscarArismendi](https://github.com/oscarArismendi)
 - [@AHReccese](https://github.com/AHReccese)
+- [@the8thbit](https://github.com/the8thbit)
 - [@chenyangsu](https://github.com/chenyangsu)
 
 
