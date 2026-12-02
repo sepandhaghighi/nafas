@@ -104,7 +104,7 @@ STANDARD_MENU = {
         20: "Swooning",
         21: "Bee",
         22: "Skull Shining",
-        23: "Floating Breath"},
+        23: "Floating"},
     "level": {
         1: "Beginner",
         2: "Medium",
@@ -187,11 +187,11 @@ SKULL_SHINING_MEDIUM = {"ratio": [1, 0, 1, 0], "unit": 1, "pre": 3, "cycle": 60}
 
 SKULL_SHINING_ADVANCED = {"ratio": [1, 0, 1, 0], "unit": 1, "pre": 3, "cycle": 200}
 
-FLOATING_BREATH_BEGINNER = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 2}
+FLOATING_BEGINNER = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 2}
 
-FLOATING_BREATH_MEDIUM = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 5}
+FLOATING_MEDIUM = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 5}
 
-FLOATING_BREATH_ADVANCED = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 10}
+FLOATING_ADVANCED = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 10}
 
 
 RELAX2_BEGINNER = {
@@ -568,9 +568,9 @@ PROGRAMS = {"Clear Mind": {"Beginner": CLEAR_MIND_BEGINNER,
             "Skull Shining": {"Beginner": SKULL_SHINING_BEGINNER,
                                      "Medium": SKULL_SHINING_MEDIUM,
                                      "Advanced": SKULL_SHINING_ADVANCED},
-            "Floating Breath": {"Beginner": FLOATING_BREATH_BEGINNER,
-                                "Medium": FLOATING_BREATH_MEDIUM,
-                                "Advanced": FLOATING_BREATH_ADVANCED},
+            "Floating": {"Beginner": FLOATING_BEGINNER,
+                                "Medium": FLOATING_MEDIUM,
+                                "Advanced": FLOATING_ADVANCED},
             }
 
 SPEAKER_LIST = [
