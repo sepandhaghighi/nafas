@@ -277,7 +277,6 @@ def generate_config(config_path: str) -> bool:
         return False
 
 
-
 def validate_config(config_data: Dict[str, Any]) -> bool:
     """
     Validate config data. Return True if config data is valid.
@@ -300,7 +299,6 @@ def validate_config(config_data: Dict[str, Any]) -> bool:
             return False
 
     ratios = [config_data["ratio"][item] for item in CONFIG_VALIDATION_MAP["ratio"]]
-
     return (
         config_data["cycle"] >= 0 and
         config_data["unit"] > 0 and
