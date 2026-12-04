@@ -488,6 +488,10 @@ False
 >>> invalid_configs.append(config)
 >>> validate_config(config)
 False
+>>> validate_config({"name": "program1", "unit": 2, "pre": 3, "cycle": 5, "ratio":["inhale"]})
+False
+>>> validate_config({"name": "program1", "unit": 2, "pre": 3, "cycle": 5, "ratio":{"inhale": "1", "exhale":"1", "retain":1, "sustain":1}})
+False
 >>> results = []
 >>> with tempfile.TemporaryDirectory() as directory:
 ...     path = os.path.join(directory, "config.json")
