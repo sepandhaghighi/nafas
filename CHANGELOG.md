@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Floating program
 ### Changed
 - `convert_time` function formatting bug fixed
-- Reject negative custom configuration values and zero-duration breathing cycles
+- Validation system modified
 - Dependencies structure modified
 - Test system modified
 - Build system modified

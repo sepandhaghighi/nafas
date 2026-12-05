@@ -283,19 +283,21 @@ def validate_config(config_data: Dict[str, Any]) -> bool:
 
     :param config_data: config data
     """
-    result = []
-    for item1 in CONFIG_VALIDATION_MAP:
+    for item1, item1_type in CONFIG_VALIDATION_MAP.items():
         if item1 not in config_data:
             return False
-        if isinstance(CONFIG_VALIDATION_MAP[item1], dict):
-            for item2 in CONFIG_VALIDATION_MAP[item1]:
+
+        if isinstance(item1_type, dict):
+            if not isinstance(config_data[item1], dict):
+                return False
+            for item2, item2_type in item1_type.items():
                 if item2 not in config_data[item1]:
                     return False
-                result.append(isinstance(config_data[item1][item2], CONFIG_VALIDATION_MAP[item1][item2]))
-        else:
-            result.append(isinstance(config_data[item1], CONFIG_VALIDATION_MAP[item1]))
-    if not all(result):
-        return False
+                if not isinstance(config_data[item1][item2], item2_type):
+                    return False
+        elif not isinstance(config_data[item1], item1_type):
+            return False
+
     ratios = [config_data["ratio"][item] for item in CONFIG_VALIDATION_MAP["ratio"]]
     return (
         config_data["cycle"] >= 0 and
