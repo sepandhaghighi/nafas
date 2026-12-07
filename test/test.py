@@ -32,6 +32,14 @@ True
 ...     set_intensity("dim")
 >>> "\x1b[2m" in f.getvalue()
 True
+>>> with contextlib.redirect_stdout(f):
+...     set_color(" LIGHTBLUE ")
+>>> "\x1b[94m" in f.getvalue()
+True
+>>> with contextlib.redirect_stdout(f):
+...     set_bg_color(" LIGHTYELLOW ")
+>>> "\x1b[103m" in f.getvalue()
+True
 >>> clear_screen()
 
 >>> print_line(10,"*")
