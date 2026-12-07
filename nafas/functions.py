@@ -406,10 +406,7 @@ def set_bg_color(bg_color: str) -> None:
     :param bg_color: background color name
     """
     if bg_color:
-        bg_color = bg_color.strip().upper()
-        if bg_color.startswith("LIGHT"):
-            bg_color += "_EX"
-        print(getattr(Back, bg_color, ""))
+        print(getattr(Back, get_color_name(bg_color), ""))
 
 
 def set_intensity(intensity: str) -> None:
