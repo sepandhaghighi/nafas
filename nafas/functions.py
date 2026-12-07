@@ -377,6 +377,18 @@ def get_sound_path(sound_name: str, speaker_id: Optional[str] = None) -> str:
     return os.path.join(cd, "sounds", speaker_id, sound_name)
 
 
+def get_color_name(color: str) -> str:
+    """
+    Return formatted color name.
+    
+    :param color: color name
+    """
+    color = color.strip().upper()
+    if color.startswith("LIGHT"):
+        color += "_EX"
+    return color
+
+
 def set_color(color: str) -> None:
     """
     Set text color.
