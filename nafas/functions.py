@@ -396,10 +396,7 @@ def set_color(color: str) -> None:
     :param color: color name
     """
     if color:
-        color = color.strip().upper()
-        if color.startswith("LIGHT"):
-            color += "_EX"
-        print(getattr(Fore, color, ""), end="")
+        print(getattr(Fore, get_color_name(color), ""), end="")
 
 
 def set_bg_color(bg_color: str) -> None:
