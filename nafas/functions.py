@@ -380,7 +380,7 @@ def get_sound_path(sound_name: str, speaker_id: Optional[str] = None) -> str:
 def get_color_name(color: str) -> str:
     """
     Return formatted color name.
-    
+
     :param color: color name
     """
     color = color.strip().upper()
