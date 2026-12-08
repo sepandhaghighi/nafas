@@ -377,6 +377,18 @@ def get_sound_path(sound_name: str, speaker_id: Optional[str] = None) -> str:
     return os.path.join(cd, "sounds", speaker_id, sound_name)
 
 
+def get_color_name(color: str) -> str:
+    """
+    Return formatted color name.
+
+    :param color: color name
+    """
+    color = color.strip().upper()
+    if color.startswith("LIGHT"):
+        color += "_EX"
+    return color
+
+
 def set_color(color: str) -> None:
     """
     Set text color.
@@ -384,10 +396,7 @@ def set_color(color: str) -> None:
     :param color: color name
     """
     if color:
-        color = color.strip().upper()
-        if color.startswith("LIGHT"):
-            color += "_EX"
-        print(getattr(Fore, color, ""), end="")
+        print(getattr(Fore, get_color_name(color), ""), end="")
 
 
 def set_bg_color(bg_color: str) -> None:
@@ -397,10 +406,7 @@ def set_bg_color(bg_color: str) -> None:
     :param bg_color: background color name
     """
     if bg_color:
-        bg_color = bg_color.strip().upper()
-        if bg_color.startswith("LIGHT"):
-            bg_color += "_EX"
-        print(getattr(Back, bg_color, ""))
+        print(getattr(Back, get_color_name(bg_color), ""))
 
 
 def set_intensity(intensity: str) -> None:
