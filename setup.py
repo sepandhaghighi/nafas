@@ -20,7 +20,7 @@ def read_description() -> str:
 setup(
     name='nafas',
     packages=['nafas'],
-    version='1.5',
+    version='1.6',
     description='Breathing gymnastics application',
     long_description=read_description(),
     long_description_content_type='text/markdown',
@@ -28,7 +28,7 @@ setup(
     author='Nafas Development Team',
     author_email='me@sepand.tech',
     url='https://github.com/sepandhaghighi/nafas',
-    download_url='https://github.com/sepandhaghighi/nafas/tarball/v1.5',
+    download_url='https://github.com/sepandhaghighi/nafas/tarball/v1.6',
     keywords='breath breathing meditation yoga pranayama',
     project_urls={
         'Source': 'https://github.com/sepandhaghighi/nafas',
