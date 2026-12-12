@@ -87,6 +87,7 @@ body:
       label: Nafas version
       description: Which version of Nafas are you using?
       options:
+        - Nafas 1.6
         - Nafas 1.5
         - Nafas 1.4
         - Nafas 1.3
