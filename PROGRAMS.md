@@ -1,6 +1,6 @@
 # Nafas Breathing Programs
 
-**Last Update: 2026-12-02**
+**Last Update: 2026-12-22**
 
 | **Program**         | **Description**                                                                                                                 | **Level**         | **Ratios**<br>**(I:R:E:S)**            | **Unit**<br>**(Seconds)** | **Cycles**      |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------|-----------------------|--------------------------|----------------|
@@ -27,6 +27,7 @@
 | Bee | Bhramari, or Bee Breath, is a calming breathing technique that involves creating a soft humming sound, resembling the gentle buzz of a bee, to promote relaxation and reduce stress. | B<br>M<br>A | 5:0:10:0<br>5:0:10:0<br>5:0:10:0 | 1<br>1<br>1 | 5<br>10<br>21 |
 | Skull Shining | Kapalbhati Pranayama, also known as Skull Shining Breath, is a dynamic yogic breathing technique of quick, active exhalations and passive inhalations. It feels energising and refreshing, and many people practise it for a clearer, more alert mind. | B<br>M<br>A | 1:0:1:0<br>1:0:1:0<br>1:0:1:0 | 1<br>1<br>1 | 30<br>60<br>200 |
 | Floating | Plavini Pranayama, or Floating Breath, is an advanced yogic breathing technique in which the practitioner swallows air to create buoyancy, traditionally to float on water. It brings a sense of lightness and mental tranquility. | B<br>M<br>A | 8:30:10:0<br>8:30:10:0<br>8:30:10:0 | 1<br>1<br>1 | 2<br>5<br>10 |
+| Bellows | Bhastrika Pranayama, or Bellows Breath, is a vigorous breathing technique that boosts energy, clears the respiratory system, and enhances mental clarity. Through forceful inhalations and exhalations, it revitalizes the body and mind, promoting overall well-being and vitality. | B<br>M<br>A | 2:0:2:0<br>2:0:2:0<br>2:0:2:0 | 1<br>1<br>1 | 10<br>30<br>50 |
 
 **Notes**:
 - *I: Inhale, R: Retain, E: Exhale, S: Sustain, B: Beginner, M: Medium, A: Advanced*

@@ -104,7 +104,8 @@ STANDARD_MENU = {
         20: "Swooning",
         21: "Bee",
         22: "Skull Shining",
-        23: "Floating"},
+        23: "Floating",
+        24: "Bellows"},
     "level": {
         1: "Beginner",
         2: "Medium",
@@ -174,7 +175,6 @@ SWOONING_MEDIUM = {"ratio": [5, 10, 7, 0], "unit": 1, "pre": 3, "cycle": 12}
 
 SWOONING_ADVANCED = {"ratio": [5, 10, 7, 0], "unit": 1, "pre": 3, "cycle": 21}
 
-
 BEE_BEGINNER = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 5}
 
 BEE_MEDIUM = {"ratio": [5, 0, 10, 0], "unit": 1, "pre": 3, "cycle": 10}
@@ -192,6 +192,12 @@ FLOATING_BEGINNER = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 2}
 FLOATING_MEDIUM = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 5}
 
 FLOATING_ADVANCED = {"ratio": [8, 30, 10, 0], "unit": 1, "pre": 3, "cycle": 10}
+
+BELLOWS_BEGINNER = {"ratio": [2, 0, 2, 0], "unit": 1, "pre": 3, "cycle": 10}
+
+BELLOWS_MEDIUM = {"ratio": [2, 0, 2, 0], "unit": 1, "pre": 3, "cycle": 30}
+
+BELLOWS_ADVANCED = {"ratio": [2, 0, 2, 0], "unit": 1, "pre": 3, "cycle": 50}
 
 
 RELAX2_BEGINNER = {
@@ -571,6 +577,9 @@ PROGRAMS = {"Clear Mind": {"Beginner": CLEAR_MIND_BEGINNER,
             "Floating": {"Beginner": FLOATING_BEGINNER,
                          "Medium": FLOATING_MEDIUM,
                          "Advanced": FLOATING_ADVANCED},
+            "Bellows": {"Beginner": BELLOWS_BEGINNER,
+                         "Medium": BELLOWS_MEDIUM,
+                         "Advanced": BELLOWS_ADVANCED},
             }
 
 SPEAKER_LIST = [
