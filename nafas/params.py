@@ -105,7 +105,8 @@ STANDARD_MENU = {
         21: "Bee",
         22: "Skull Shining",
         23: "Floating",
-        24: "Bellows"},
+        24: "Bellows",
+        25: "Victorious"},
     "level": {
         1: "Beginner",
         2: "Medium",
@@ -199,6 +200,11 @@ BELLOWS_MEDIUM = {"ratio": [2, 0, 2, 0], "unit": 1, "pre": 3, "cycle": 30}
 
 BELLOWS_ADVANCED = {"ratio": [2, 0, 2, 0], "unit": 1, "pre": 3, "cycle": 50}
 
+VICTORIOUS_BEGINNER = {"ratio": [5, 0, 8, 0], "unit": 1, "pre": 3, "cycle": 7}
+
+VICTORIOUS_MEDIUM = {"ratio": [5, 0, 8, 0], "unit": 1, "pre": 3, "cycle": 15}
+
+VICTORIOUS_ADVANCED = {"ratio": [5, 0, 8, 0], "unit": 1, "pre": 3, "cycle": 27}
 
 RELAX2_BEGINNER = {
     "ratio": [
@@ -580,6 +586,9 @@ PROGRAMS = {"Clear Mind": {"Beginner": CLEAR_MIND_BEGINNER,
             "Bellows": {"Beginner": BELLOWS_BEGINNER,
                          "Medium": BELLOWS_MEDIUM,
                          "Advanced": BELLOWS_ADVANCED},
+            "Victorious": {"Beginner": VICTORIOUS_BEGINNER,
+                           "Medium": VICTORIOUS_MEDIUM,
+                           "Advanced": VICTORIOUS_ADVANCED}
             }
 
 SPEAKER_LIST = [
