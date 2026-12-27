@@ -180,7 +180,7 @@ True
 22- Skull Shining (~ 3 minutes)
 23- Floating (~ 5 minutes)
 24- Bellows (~ 2 minutes)
-25- Victorious (~ 7 minutes)
+25- Victorious (~ 4 minutes)
 - Choose a level:
 <BLANKLINE>
 1- Beginner
